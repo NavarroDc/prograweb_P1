@@ -63,14 +63,14 @@ namespace Carniceria.API.Datos
             new Proveedor
             {
                 Id = _idProveedorPorDefecto,
-                TipoIdentificacion = "Cédula nacional",
+                TipoIdentificacion = 1,
                 Identificacion = "10101010",
                 RazonSocial = "Walmart",
                 PersonaContacto = "Manuel",
                 Telefono = "88888888",
                 CorreoElectronico = "datoInicial321@gmail.com",
-                TipoSuministro = "Empaques",
-                FrecuenciaEntrega = "Quincenal"
+                TipoSuministro = 6,
+                FrecuenciaEntrega = 4
             }
         };
         public static List<Factura> Facturas { get; set; } = new List<Factura>

@@ -11,38 +11,38 @@ namespace Carniceria.Models
 
         [Required(ErrorMessage = "Debe seleccionar el tipo de identificación...")]
         [Display(Name = "Tipo de identificación")]
-        public string TipoIdentificacion { get; set; }
+        public byte TipoIdentificacion { get; set; }
 
         [Required(ErrorMessage = "Debe escribir la identificación...")]
         [Display(Name = "Identificación")]
-        public string Identificacion { get; set; }
+        public string Identificacion { get; set; } = string.Empty;
 
         [Required(ErrorMessage = "Debe escribir la razón social o nombre comercial...")]
         [StringLength(100, MinimumLength = 3, ErrorMessage = "La razón social debe tener entre 3 y 100 caracteres...")]
         [Display(Name = "Razón social")]
-        public string RazonSocial { get; set; }
+        public string RazonSocial { get; set; } = string.Empty;
 
         [Required(ErrorMessage = "Debe escribir el nombre de la persona de contacto...")]
         [StringLength(100, MinimumLength = 3, ErrorMessage = "El nombre del contacto debe tener entre 3 y 100 caracteres...")]
         [Display(Name = "Persona de contacto")]
-        public string PersonaContacto { get; set; }
+        public string PersonaContacto { get; set; } = string.Empty;
 
         [Required(ErrorMessage = "Debe escribir el número de teléfono...")]
         [RegularExpression(@"^\d{8}$", ErrorMessage = "El número de teléfono debe tener 8 dígitos...")]
         [Display(Name = "Teléfono")]
-        public string Telefono {  get; set; }
+        public string Telefono { get; set; } = string.Empty;
 
         [Required(ErrorMessage = "Debe escribir el correo electrónico...")]
         [EmailAddress(ErrorMessage = "El formato del correo electrónico no es válido...")]
         [Display(Name = "Correo electrónico")]
-        public string CorreoElectronico { get; set; }
+        public string CorreoElectronico { get; set; } = string.Empty;
 
         [Required(ErrorMessage = "Debe seleccionar el tipo de suministro...")]
         [Display(Name = "Tipo de suministro")]
-        public string TipoSuministro { get; set; }
+        public byte TipoSuministro { get; set; }
 
         [Required(ErrorMessage = "Debe seleccionar la frecuencia de entrega...")]
         [Display(Name = "Frecuencia de entrega")]
-        public string FrecuenciaEntrega { get; set; }
+        public byte FrecuenciaEntrega { get; set; }
     }
 }

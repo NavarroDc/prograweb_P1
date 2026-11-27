@@ -19,14 +19,14 @@ namespace Carniceria.Models
 
         [Required(ErrorMessage = "Debe seleccionar el área de trabajo...")]
         [Display(Name = "Área de trabajo")]
-        public byte AreaTrabajo { get; set; }
+        public byte AreaTrabajoId { get; set; }
 
         [Required(ErrorMessage = "Debe seleccionar el puesto...")]
         [Display(Name = "Puesto")]
-        public byte Puesto { get; set; }
+        public byte PuestoId { get; set; }
 
         [Required(ErrorMessage = "Debe seleccionar el turno...")]
         [Display(Name = "Turno")]
-        public byte Turno { get; set; } 
+        public byte TurnoId { get; set; } 
     }
  }

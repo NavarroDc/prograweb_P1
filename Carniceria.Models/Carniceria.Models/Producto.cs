@@ -9,23 +9,25 @@ namespace Carniceria.Models
     {
         public Guid Id { get; set; }
 
-        public Guid ProveedorId { get; set; }
+        [Required(ErrorMessage = "Debe seleccionar el proveedor principal...")]
+        [Display(Name = "Proveedor principal")]
+        public Guid ProveedorPrincipalId { get; set; }
 
         [Required(ErrorMessage = "Debe escribir el código del producto...")]
         [StringLength(20, MinimumLength = 1, ErrorMessage = "El código del producto debe tener entre 1 y 20 caracteres")]
         [RegularExpression(@"^[a-zA-Z0-9]+$", ErrorMessage = "El código del producto solo debe tener letras y números sin espacios")]
         [Display(Name = "Código del producto")]
-        public string CodigoProducto { get; set; }
+        public string Codigo { get; set; } = string.Empty;
 
         [Required(ErrorMessage = "Debe escribir el nombre del producto...")]
         [StringLength(80, MinimumLength = 3, ErrorMessage = "El nombre del producto debe tener entre 3 y 80 caracteres")]
         [RegularExpression(@"^[a-zA-Z0-9áéíóúÁÉÍÓÚñÑ\s]+$", ErrorMessage = "El nombre solo permite caracteres alfanuméricos y espacios.")]
         [Display(Name = "Nombre del producto")]
-        public string NombreProducto { get; set; }
+        public string Nombre { get; set; } = string.Empty;
 
         [Required(ErrorMessage = "Debe seleccionar la categoría del producto...")]
         [Display(Name = "Categoría")]
-        public string Categoria {  get; set; }
+        public string CategoriaId {  get; set; }
 
         [Required(ErrorMessage = "Debe seleccionar la unidad de medida del producto...")]
         [Display(Name = "Unidad de medida")]

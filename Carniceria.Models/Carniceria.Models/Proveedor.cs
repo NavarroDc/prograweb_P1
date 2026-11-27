@@ -11,7 +11,7 @@ namespace Carniceria.Models
 
         [Required(ErrorMessage = "Debe seleccionar el tipo de identificación...")]
         [Display(Name = "Tipo de identificación")]
-        public byte TipoIdentificacion { get; set; }
+        public byte TipoIdentificacionId { get; set; }
 
         [Required(ErrorMessage = "Debe escribir la identificación...")]
         [Display(Name = "Identificación")]
@@ -39,10 +39,10 @@ namespace Carniceria.Models
 
         [Required(ErrorMessage = "Debe seleccionar el tipo de suministro...")]
         [Display(Name = "Tipo de suministro")]
-        public byte TipoSuministro { get; set; }
+        public byte TipoSuministroId { get; set; }
 
         [Required(ErrorMessage = "Debe seleccionar la frecuencia de entrega...")]
         [Display(Name = "Frecuencia de entrega")]
-        public byte FrecuenciaEntrega { get; set; }
+        public byte FrecuenciaEntregaId { get; set; }
     }
 }

@@ -38,9 +38,9 @@ namespace Carniceria.API.Datos
                 FechaNacimiento = new DateTime(2003, 8, 13),
                 SalarioMensual = 10000,
                 FechaIngreso = new DateTime(2020, 8, 13),
-                AreaTrabajo = 1,
-                Puesto = 2,
-                Turno = 2
+                AreaTrabajoId = 1,
+                PuestoId = 2,
+                TurnoId = 2
             }
         };
         public static List<Producto> Productos { get; set; } = new List<Producto>
@@ -48,10 +48,10 @@ namespace Carniceria.API.Datos
             new Producto
             {
                 Id = Guid.NewGuid(),
-                ProveedorId = _idProveedorPorDefecto,
-                CodigoProducto = "123abc",
-                NombreProducto = "Salchichón",
-                Categoria = "Embutidos",
+                ProveedorPrincipalId = _idProveedorPorDefecto,
+                Codigo = "123abc",
+                Nombre = "Salchichón",
+                CategoriaId = "Embutidos",
                 UnidadMedida = "Unidad",
                 PrecioUnidadMedida = 15000,
                 ExistenciaActual = 30,
@@ -63,14 +63,14 @@ namespace Carniceria.API.Datos
             new Proveedor
             {
                 Id = _idProveedorPorDefecto,
-                TipoIdentificacion = 1,
+                TipoIdentificacionId = 1,
                 Identificacion = "10101010",
                 RazonSocial = "Walmart",
                 PersonaContacto = "Manuel",
                 Telefono = "88888888",
                 CorreoElectronico = "datoInicial321@gmail.com",
-                TipoSuministro = 6,
-                FrecuenciaEntrega = 4
+                TipoSuministroId = 6,
+                FrecuenciaEntregaId = 4
             }
         };
         public static List<Factura> Facturas { get; set; } = new List<Factura>

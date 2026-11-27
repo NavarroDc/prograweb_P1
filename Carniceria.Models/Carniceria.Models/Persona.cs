@@ -8,7 +8,7 @@ namespace Carniceria.Models
 
         [Required(ErrorMessage = "Debe seleccionar el tipo de identificación...")]
         [Display(Name = "Tipo de identificación")]
-        public byte TipoIdentificacion { get; set; }
+        public byte TipoIdentificacionId { get; set; }
 
         [Required(ErrorMessage = "Debe escribir la identificación...")]
         [StringLength(50, MinimumLength = 1, ErrorMessage = "La identificación debe tener entre 1 y 50 caracteres...")]

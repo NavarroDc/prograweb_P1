@@ -16,7 +16,7 @@ namespace Carniceria.API.Datos
             new Cliente
             {
                 Id = Guid.NewGuid(),
-                TipoIdentificacion = "Cédula nacional",
+                TipoIdentificacion = 1,
                 Identificacion = "10101010",
                 Nombre = "María",
                 PrimerApellido = "Martínez",
@@ -30,7 +30,7 @@ namespace Carniceria.API.Datos
             new Empleado
             {
                 Id = Guid.NewGuid(),
-                TipoIdentificacion = "Cédula nacional",
+                TipoIdentificacion = 1,
                 Identificacion = "10101010",
                 Nombre = "Alejandro",
                 PrimerApellido = "Vega",
@@ -38,9 +38,9 @@ namespace Carniceria.API.Datos
                 FechaNacimiento = new DateTime(2003, 8, 13),
                 SalarioMensual = 10000,
                 FechaIngreso = new DateTime(2020, 8, 13),
-                AreaTrabajo = "Administración",
-                Puesto = "Asistente administrativo",
-                Turno = "Tarde"
+                AreaTrabajo = 1,
+                Puesto = 2,
+                Turno = 2
             }
         };
         public static List<Producto> Productos { get; set; } = new List<Producto>
